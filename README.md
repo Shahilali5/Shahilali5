@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 I’m currently working on [ChampuMusic Bot](https://github.com/Shahilali5/ChampuMusic)
+- 🔭 I’m currently working on [ChampuMusic Bot](https://github.com/Shahilali5/ShahilMusicBot)
 - 💼 Owner of multiple Telegram Bots & Web Projects
 - 🌍 From **Uttar Pradesh, India**
 - 💡 Passionate about **Bot Development, Automation, and Full Stack Web Development**
