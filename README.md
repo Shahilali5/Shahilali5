@@ -20,7 +20,7 @@
 - 💼 Owner of multiple Telegram Bots & Web Projects
 - 🌍 From **Uttar Pradesh, India**
 - 💡 Passionate about **Bot Development, Automation, and Full Stack Web Development**
-- 💌 Email me: **ms7371091@gmail.com**
+- 💌 Email me: **codewithshahil@gmail.com**
 
 ---
 
