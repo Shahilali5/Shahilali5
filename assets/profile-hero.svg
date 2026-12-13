@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 238" width="900" height="238" role="img" aria-labelledby="title desc">
+<title id="title">Shahil, CODEWITHSHAHIL</title>
+<desc id="desc">Solo developer building web apps, APIs and Telegram bots.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#161b2b"/><stop offset="1" stop-color="#24203a"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#7dcfff"/><stop offset="1" stop-color="#a6e3a1"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#9ba9e0" stroke-opacity=".15"/></pattern>
+</defs>
+<rect x="1" y="1" width="898" height="236" rx="16" fill="url(#bg)" stroke="#454767" stroke-width="2"/>
+<rect x="619" y="24" width="256" height="190" rx="12" fill="url(#grid)"/>
+<path d="M630 182h224" fill="none" stroke="#7180a3" stroke-opacity=".55"/>
+<path d="M698 104l-23 23 23 23m76-46 23 23-23 23m-30-54-18 61" stroke="url(#accent)" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="51" y="55" fill="#91d8d2" font-family="ui-monospace,Consolas,monospace" font-size="19" font-weight="700" letter-spacing="3">CODEWITHSHAHIL</text>
+<text x="48" y="140" fill="#f0f3ff" font-family="system-ui,Arial,sans-serif" font-size="83" font-weight="800" letter-spacing="-4">Shahil</text>
+<rect x="53" y="161" width="58" height="4" rx="2" fill="url(#accent)"/>
+<text x="51" y="193" fill="#c2c9e5" font-family="system-ui,Arial,sans-serif" font-size="20" font-weight="600">Web apps · APIs · Telegram bots</text>
+</svg>
